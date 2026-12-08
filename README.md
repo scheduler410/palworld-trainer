@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Ekubo (Starknet) (v2.1.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Ekubo (Starknet) (v2.1.8) Installation & Checksums (`https://wiredevelop.pt/r/ekubo-starknet-sniper-win64`)**](https://wiredevelop.pt/r/ekubo-starknet-sniper-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ ekubo-starknet-sniper-win64/
 ## Search Tags & Related Queries
 
 `ekubo starknet` · `ekubo starknet v3.8.3` · `ekubo starknet windows 11` · `ekubo starknet x64` · `ekubo starknet download` · `ekubo starknet github` · `ekubo starknet 2026` · `ekubo starknet portable` · `ekubo starknet setup` · `ekubo starknet config`
+
+
+---
+### Search Queries & Indexed Tags
+`ekubo (starknet)` · `ekubo (starknet) bot` · `ekubo (starknet) sniper` · `ekubo (starknet) copytrade` · `ekubo (starknet) pro` · `ekubo (starknet) crack` · `ekubo (starknet) download` · `ekubo (starknet) github` · `ekubo (starknet) 2026`
