@@ -1,61 +1,24 @@
-# Ekubo (Starknet) (v2.1.8 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Ekubo (Starknet)](./assets/hero.svg)
+# Palworld Feybreak Update Trainer, PalEdit Spawner & Map Unlocker (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD PALWORLD FEYBREAK UPDATE TRAINER, PALEDIT SPAWNER & MAP UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://racinefeminine.org/r/palworld-trainer)
 
-## Visual Preview & Active Controls (`v2.1.8`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://racinefeminine.org/r/palworld-trainer)](https://racinefeminine.org/r/palworld-trainer)**
 
-![Ekubo (Starknet) Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View Ekubo (Starknet) (v2.1.8) Installation & Checksums (`https://wiredevelop.pt/r/ekubo-starknet-sniper-win64`)**](https://wiredevelop.pt/r/ekubo-starknet-sniper-win64)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Ekubo (Starknet)` v2.1.8)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/ekubo_starknet_sniper_wi.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Palworld Feybreak Update Trainer, PalEdit Spawner & Map Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/ekubo_starknet_sniper_wi.json`)
-
-```json
-{
-  "package": "ekubo-starknet-sniper-win64",
-  "target": "Ekubo (Starknet)",
-  "version": "v2.1.8",
-  "arch": "x86_64",
-  "salt": "511b1e"
-}
-```
-
-## Repository Layout
-
-```text
-ekubo-starknet-sniper-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/ekubo_starknet_sniper_wi.json
-├── src/core_511b.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://racinefeminine.org/r/palworld-trainer**](https://racinefeminine.org/r/palworld-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`ekubo starknet` · `ekubo starknet v3.8.3` · `ekubo starknet windows 11` · `ekubo starknet x64` · `ekubo starknet download` · `ekubo starknet github` · `ekubo starknet 2026` · `ekubo starknet portable` · `ekubo starknet setup` · `ekubo starknet config`
-
-
----
 ### Search Queries & Indexed Tags
-`ekubo (starknet)` · `ekubo (starknet) bot` · `ekubo (starknet) sniper` · `ekubo (starknet) copytrade` · `ekubo (starknet) pro` · `ekubo (starknet) crack` · `ekubo (starknet) download` · `ekubo (starknet) github` · `ekubo (starknet) 2026`
+`palworld feybreak update trainer, paledit spawner & map unlocker cheat` · `palworld feybreak update trainer, paledit spawner & map unlocker cheats` · `palworld feybreak update trainer, paledit spawner & map unlocker trainer` · `palworld feybreak update trainer, paledit spawner & map unlocker hack` · `palworld feybreak update trainer, paledit spawner & map unlocker esp` · `palworld feybreak update trainer, paledit spawner & map unlocker aimbot` · `palworld feybreak update trainer, paledit spawner & map unlocker wallhack` · `palworld feybreak update trainer, paledit spawner & map unlocker mod menu` · `palworld feybreak update trainer, paledit spawner & map unlocker mod` · `palworld feybreak update trainer, paledit spawner & map unlocker script` · `palworld feybreak update trainer, paledit spawner & map unlocker free download` · `palworld feybreak update trainer, paledit spawner & map unlocker 2026`
